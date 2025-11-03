@@ -53,6 +53,7 @@ class AppTheme {
     );
   }
 
+//dark theme
   static ThemeData get dark {
     final base = ThemeData(
       colorScheme: ColorScheme.fromSeed(
